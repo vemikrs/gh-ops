@@ -9,17 +9,11 @@ export default defineConfig({
       sidebar: [
         {
           label: '原則（Bible）',
-          autogenerate: { 
-            directory: 'bible',
-            collapsed: false,
-          },
+          items: [{ autogenerate: { directory: 'bible', collapsed: false } }],
         },
         {
           label: '運用（Framework）',
-          autogenerate: { 
-            directory: 'framework',
-            collapsed: false,
-          },
+          items: [{ autogenerate: { directory: 'framework', collapsed: false } }],
         },
       ],
       locales: {
